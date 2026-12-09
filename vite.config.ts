@@ -33,7 +33,7 @@ export default defineConfig({
         }
         return `${entryName}.${ext}`;
       },
-      formats: ['es', 'cjs'],
+      formats: ['es'],
     },
     rollupOptions: { treeshake: true, external: ['path', 'fs', 'react', 'react-dom', 'react/jsx-runtime', 'sanity', '@sanity/ui'] },
   },
